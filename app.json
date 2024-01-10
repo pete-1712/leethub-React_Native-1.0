@@ -31,7 +31,8 @@
     },
     "owner": "dev_user",
     "android": {
-      "package": "com.example.leethub"
+      "package": "com.example.leethub",
+      "versionCode":2
     }
   }
 }
